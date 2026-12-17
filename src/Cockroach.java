@@ -1,5 +1,6 @@
 public class Cockroach
 {
+    
     private String name;
     private int speed;
     private double stamina;
@@ -10,7 +11,7 @@ public class Cockroach
 
     public Cockroach()
     {
-        this.name = "Skitter";
+        this.name = "Wobbleknees"; // yo i like this better than the other name
         this.speed = 5;
         this.stamina = 0.75;
         this.position = 0;
@@ -102,7 +103,7 @@ public class Cockroach
         }
     }
 
-    // Brain method: computes movement per round using speed, stamina, and track state
+    // this method computes movement per round using speed, stamina, and track state
     public int advanceStep(int roundNumber, int trackLength)
     {
         double roll = Math.random();
@@ -133,7 +134,7 @@ public class Cockroach
         return stepSize;
     }
 
-    // Compares two Cockroach objects, prints a user-tailored note, and returns the favored reference
+    // Compares two Cockroach objects, prints a user tailored note, and returns the favored reference :)
     public Cockroach compareMatchup(Cockroach rival, String scoutFocus)
     {
         String cleanFocus = scoutFocus.trim().toUpperCase();
